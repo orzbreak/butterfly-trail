@@ -86,3 +86,6 @@ h1{font-size:clamp(46px,12vw,68px)}
 button{padding:12px 5px;font-size:16px}#entry i{font-size:16px}
 .doc{padding-top:44px}.contact{padding:21px}.doc p,summary{font-size:16px}
 }
+footer .rights{border-top:1px solid #ffffff38;color:#e0ebe1;font-size:14px;line-height:1.7;padding-block:16px 24px}
+.rights a{color:#ffdc9b;white-space:nowrap}
+.doc p{overflow-wrap:anywhere}
